@@ -1,8 +1,5 @@
 # Collateral antibiotic resistance with overlap screening and target trial emulation
 
-Analysis code for the article *Causal estimation of collateral antibiotic resistance from
-health records with overlap screening and target trial emulation*.
-
 The code estimates the **collateral cost** of an antibiotic class: how much giving the class
 now raises the probability that the patient's next culture is resistant to it. It does this
 for every class at two health systems and reports an estimate only where the data can
@@ -65,16 +62,9 @@ The article's results were produced on the CPU with Python 3.11, pandas 3.0, Num
 scikit-learn 1.9 and XGBoost 3.2. On macOS, XGBoost must be imported before PyTorch because
 both ship an OpenMP runtime; `armd/__init__.py` handles this, so keep its import order.
 
-## Checking the installation without the data
-
-```bash
-pytest -q                               # about 130 tests on synthetic data
-python -m armd.run_analysis --smoke     # whole pipeline on a generated release
-```
-
 ## Data
 
-The data are not redistributed here. Download both releases of the Antibiotic Resistance
+Download both releases of the Antibiotic Resistance
 Microbiology Dataset (ARMD) from Dryad under the terms set by their authors:
 
 - Stanford: https://doi.org/10.5061/dryad.jq2bvq8kp (described in *Sci Data* 2025; 12: 1299,

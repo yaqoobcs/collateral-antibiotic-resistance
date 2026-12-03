@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and the ARMD dataset."
+title: "Causal estimation of collateral antibiotic resistance from health records with overlap screening and target trial emulation: analysis code"
+type: software
+license: MIT
+version: "3.0.0"
+date-released: "2026-12-02"
+authors:
+  - family-names: Yaqoob
+    given-names: Tanzeela
+    affiliation: "School of Health, Medicine and Life Sciences, University of Hertfordshire"
+  - family-names: Yaqoob
+    given-names: Muhammad
+    affiliation: "School of Physics, Engineering and Computer Science, University of Hertfordshire"
+  - family-names: Ibrahim
+    given-names: Muhammad
+    affiliation: "The University of Agriculture, Peshawar; Leiden University"
